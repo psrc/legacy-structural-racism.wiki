@@ -1,1 +1,1 @@
-Welcome to the legacy-structural-racism wiki!
+A place to store draft materials that are used in the Legacy of Structural Racism StoryMap.
